@@ -205,3 +205,13 @@ MIT License - see [LICENSE](LICENSE) for details.
 - [DVWA](https://github.com/digininja/DVWA)
 - [WebGoat](https://github.com/WebGoat/WebGoat)
 - [Mutillidae](https://github.com/webpwnized/mutillidae)
+
+## Portfolio context
+
+This project demonstrates Python CLI development, Docker-based lab orchestration, and reproducible environments for **authorized web application security practice**. It complements my hands-on training in web penetration testing.
+
+- [Hack The Box](https://profile.hackthebox.com/profile/01a09188-1f31-706c-b85a-f3b800cbbb9e)
+- [TryHackMe](https://tryhackme.com/p/hmat)
+- [LinkedIn](https://www.linkedin.com/in/hikmat-mammadli/)
+
+**Safety:** Run intentionally vulnerable applications only in isolated, permissioned lab environments. Review Docker networking and exposed ports before use.
